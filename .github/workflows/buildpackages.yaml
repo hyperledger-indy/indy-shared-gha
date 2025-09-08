@@ -34,7 +34,7 @@ jobs:
       pkgVer: ${{ steps.version.outputs.pkgVer }}
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set Build Version
         id: version
@@ -54,7 +54,7 @@ jobs:
       image: ${{ inputs.DOCKER_IMAGE }}
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Build Deployment Package
         run: |
@@ -74,10 +74,10 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.10'
 
@@ -126,7 +126,7 @@ jobs:
       image: ${{ inputs.DOCKER_IMAGE }}
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Try load from cache.
         id: third-party-dependencies
